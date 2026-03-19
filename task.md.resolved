@@ -1,0 +1,29 @@
+# Task Plan: Game Key Marketplace
+
+- [ ] Project Initialization
+  - [ ] Set up directory structure for monorepo (frontend, backend)
+  - [ ] Initialize Node.js backend with Express and Mongoose
+  - [ ] Initialize React frontend with Vite
+- [ ] Database Implementation (MongoDB)
+  - [ ] User Schema (role: admin/user, credentials)
+  - [ ] Game Schema (title, description, price, platforms, stock, image)
+  - [ ] Order Schema (user, games, total, status)
+- [ ] Backend API Development
+  - [ ] Authentication APIs (Login, Register for Users & Admins)
+  - [ ] Game Catalog APIs (List, Get, Search - public)
+  - [ ] Admin Game APIs (Create, Update, Delete)
+  - [ ] Checkout API (Process dummy purchase)
+- [ ] Frontend Development - Core Setup & Styling
+  - [ ] Configure React Router and Global State (Context API)
+  - [ ] Implement premium dark theme CSS (Russian localization)
+- [ ] Frontend Development - User Views
+  - [ ] Catalog Page (Grid, Search, Filters)
+  - [ ] Product Page (Details, Add to Cart)
+  - [ ] Shopping Cart & Checkout flow
+  - [ ] Authentication pages
+- [ ] Frontend Development - Admin Views
+  - [ ] Admin Dashboard (Inventory List)
+  - [ ] Game Management Forms (Add, Edit, Delete)
+- [ ] Finalization
+  - [ ] Testing and styling polish
+  - [ ] Create setup and run documentation (README.md)
